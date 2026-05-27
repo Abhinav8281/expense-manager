@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #192524;
+  background: #fcfaf5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background:
+    radial-gradient(circle at 8% 8%, rgba(212, 232, 214, 0.62), transparent 29rem),
+    radial-gradient(circle at 96% 16%, rgba(232, 121, 74, 0.1), transparent 27rem),
+    #fcfaf5;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+@layer components {
+  .button-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-forest px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#103f38] focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center rounded-xl border border-[#d5ded6] bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:border-[#b8cabb] hover:bg-mint focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2 disabled:opacity-45;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-[#d8dfd9] bg-white px-4 py-3 text-sm text-ink outline-none transition placeholder:text-[#85938e] focus:border-forest focus:ring-2 focus:ring-forest/15;
+  }
+
+  .label {
+    @apply mb-2 block text-sm font-medium text-[#3a4b47];
+  }
+
+  .card {
+    @apply rounded-3xl border border-[#e7e8df] bg-white shadow-card;
+  }
+}
